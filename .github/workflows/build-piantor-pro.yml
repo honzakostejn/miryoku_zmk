@@ -24,4 +24,6 @@ jobs:
     with:
       board: '["piantor_pro_bt_left","piantor_pro_bt_right"]'
       extra_shield: '["sharp_mip"]'
-      alphas: ${{ format('["{0}"]', inputs.alphas) }}
+      alphas: '["QWERTY"]'
+      extra: '["ColemakDHK"]'
+      tap: '["QWERTY"]'
